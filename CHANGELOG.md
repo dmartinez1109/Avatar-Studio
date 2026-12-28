@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1 — prepared for release
+## 1.0.1 — Community Update
 
 - Add a large Join Discord button at the top of Home, plus sidebar and Help shortcuts.
 - Add Report a bug, Suggest a feature and View all reports to Home and Settings > Help.
@@ -9,7 +9,7 @@
 - Fix switching between Get started and My dashboard on Home.
 - Update package metadata to 1.0.1; previous local settings are retained.
 
-Automated checks passed, including Discord and feedback destinations, layout and premium-preview restrictions. Windows browser launch and live OBS checks for this update remain to be confirmed. The 1.0.1 ZIP awaits attachment to its GitHub release.
+Automated checks passed, including Discord and feedback destinations, layout and premium-preview restrictions. Windows browser launch and live OBS checks for this update remain to be confirmed. The Free ZIP is available in [release v1.0.1](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0.1).
 
 ## 1.0.0 — first release
 

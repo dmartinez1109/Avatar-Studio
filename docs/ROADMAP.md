@@ -13,7 +13,7 @@
 - Prioritize reproducible crashes, setup failures, microphone and capture bugs.
 - Improve installation documentation based on feedback.
 - [x] Add prominent Discord community links in 1.0.1.
-- [x] Build in-app bug report, feature request and report-list links in 1.0.1 (release attachment pending).
+- [x] Build in-app bug report, feature request and report-list links in 1.0.1 (released).
 - Improve release/update links.
 
 ## 1.1 and later
