@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible issue with Avatar Studio
+title: "[Bug]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Avatar Studio version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows and OBS versions (if applicable)
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional screenshots or details
+      description: Remove private information before posting. Do not upload full backups or credentials.

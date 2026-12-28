@@ -1,2 +1,35 @@
-# Avatar-Studio
-Free real-time animated avatars for streamers and content creators. One Mic. Hundreds of Faces.
+# Avatar Studio 1.0
+
+**One Mic. Hundreds of Faces.**
+
+Avatar Studio is a Windows desktop app for streamers and content creators who want to appear on stream as an animated avatar. Choose a face, connect your microphone and add the separate avatar window to your OBS scene.
+
+> **Release status:** 1.0 is prepared for launch. The download will appear after validation and publication.
+
+[Download the latest release (when available)](https://github.com/dmartinez1109/Avatar-Studio/releases/latest) · [Installation and OBS guide](docs/QUICK-START.md) · [Report a bug or suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new/choose)
+
+![Avatar Studio dashboard](images/home.jpg)
+
+## Features
+
+- 159 free avatars, with custom image uploads and favorites.
+- Microphone-driven speech animation, eye blinks, winks and mouth movement.
+- Eight live reactions, customizable looks and a compact dashboard.
+- Separate OBS avatar window with transparency support.
+- Premium feature and character previews for trying features privately. Purchasing is currently unavailable.
+- Local microphone processing and settings; no account or subscription required.
+
+## Getting started
+
+1. Download the Free Windows 64-bit ZIP from Releases.
+2. Extract the ZIP and start `AvatarStudio-FREE.exe`.
+3. Click **Home > Get started > Start guided setup** to select a face and microphone.
+4. Follow the [OBS setup guide](docs/QUICK-START.md) and make a short test recording.
+
+This is an unsigned Windows build. Download only from a trusted source. Real Windows microphone and OBS capture testing must be completed before public distribution.
+
+## Support and development
+
+Use the issue templates to report reproducible problems or propose improvements. See the [changelog](CHANGELOG.md) for version history, the [roadmap](docs/ROADMAP.md) for planned work, and the [product specification](docs/SPECIFICATION.md) for expected behavior. Please do not attach private photos, backups, credentials or recordings of others without permission.
+
+This repository provides release documentation and Free downloads. Application source and Owner Edition are maintained separately. Third-party acknowledgments are included in [THIRD-PARTY-NOTICES.txt](docs/THIRD-PARTY-NOTICES.txt).

@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest an improvement to Avatar Studio
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like to be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: How would this improve your streaming workflow?
+    validations:
+      required: true
+  - type: textarea
+    id: ideas
+    attributes:
+      label: Optional examples or ideas
