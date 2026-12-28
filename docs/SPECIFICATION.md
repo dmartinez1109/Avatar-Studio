@@ -28,4 +28,4 @@ Keep the Owner package and application source in a separate private development 
 
 ## Feedback
 
-GitHub Issues will collect bug reports and feature ideas. Avoid posting personal photos, private recordings or backups in issue attachments. In 1.0.1, Home and Settings > Help provide three discoverable buttons that open the official report, suggestion and issue-list pages. The app must not submit diagnostic data or private information automatically. Posting requires signing in to GitHub in the browser.
+GitHub Issues will collect bug reports and feature ideas. Avoid posting personal photos, private recordings or backups in issue attachments. In 1.0.1, Home and Settings > Help provide three discoverable buttons that open the official report, suggestion and issue-list pages. The app must not submit diagnostic data or private information automatically. Posting requires signing in to GitHub in the browser. A prominent Join Discord button on Home and shortcuts in the sidebar and Help open the official community invite without transmitting app data.

@@ -2,13 +2,14 @@
 
 ## 1.0.1 — prepared for release
 
+- Add a large Join Discord button at the top of Home, plus sidebar and Help shortcuts.
 - Add Report a bug, Suggest a feature and View all reports to Home and Settings > Help.
 - Feedback opens the official GitHub pages in the default browser. Nothing is sent automatically.
 - Make all three links discoverable in settings search and preserve narrow-window layout.
 - Fix switching between Get started and My dashboard on Home.
 - Update package metadata to 1.0.1; previous local settings are retained.
 
-Automated checks passed, including feedback destinations, layout and premium-preview restrictions. Windows browser launch and live OBS checks for this update remain to be confirmed. The 1.0.1 ZIP awaits attachment to its GitHub release.
+Automated checks passed, including Discord and feedback destinations, layout and premium-preview restrictions. Windows browser launch and live OBS checks for this update remain to be confirmed. The 1.0.1 ZIP awaits attachment to its GitHub release.
 
 ## 1.0.0 — first release
 
