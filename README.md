@@ -6,6 +6,10 @@ Avatar Studio is a Windows desktop app for streamers and content creators who wa
 
 > **Release status:** Version 1.0 is available as a free Windows download. The owner reports successful Windows and OBS integration testing.
 
+## [Join Discord — Click here to join](https://discord.gg/bkSNvPzRhR)
+
+Join the Avatar Studio community to ask questions, share feedback and discuss future updates.
+
 [Download the latest release](https://github.com/dmartinez1109/Avatar-Studio/releases/latest) · [Installation and OBS guide](docs/QUICK-START.md) · [Report a bug or suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new/choose)
 
 ![Avatar Studio dashboard](images/home.jpg)
