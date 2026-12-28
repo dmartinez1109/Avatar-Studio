@@ -1,6 +1,6 @@
 # Roadmap
 
-## Before public release
+## Release follow-up
 
 - Confirm brand availability and distribution rights for included media.
 - [x] Owner-reported successful Windows build and OBS integration test (December 28, 2026).
@@ -12,7 +12,8 @@
 
 - Prioritize reproducible crashes, setup failures, microphone and capture bugs.
 - Improve installation documentation based on feedback.
-- Add easy in-app links for reporting bugs, feature requests and releases.
+- [x] Build in-app bug report, feature request and report-list links in 1.0.1 (release attachment pending).
+- Improve release/update links.
 
 ## 1.1 and later
 
