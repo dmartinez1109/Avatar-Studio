@@ -3,8 +3,9 @@
 ## Before public release
 
 - Confirm brand availability and distribution rights for included media.
-- Verify Windows installation, microphone reconnect, OBS transparency and live performance.
-- Test on a second Windows machine and verify premium previews stay separate from OBS output.
+- [x] Owner-reported successful Windows build and OBS integration test (December 28, 2026).
+- [ ] Additional checks for microphone reconnect, transparency and performance across hardware.
+- Broader compatibility testing on additional Windows machines, including private preview isolation.
 - Review the unsigned executable and release packaging.
 
 ## 1.0.x

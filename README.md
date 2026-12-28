@@ -4,7 +4,7 @@
 
 Avatar Studio is a Windows desktop app for streamers and content creators who want to appear on stream as an animated avatar. Choose a face, connect your microphone and add the separate avatar window to your OBS scene.
 
-> **Release status:** 1.0 is prepared for launch. The download will appear after validation and publication.
+> **Release status:** 1.0 is packaged and the owner reports successful Windows and OBS integration testing. The download will appear after publication.
 
 [Download the latest release (when available)](https://github.com/dmartinez1109/Avatar-Studio/releases/latest) · [Installation and OBS guide](docs/QUICK-START.md) · [Report a bug or suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new/choose)
 
@@ -26,7 +26,7 @@ Avatar Studio is a Windows desktop app for streamers and content creators who wa
 3. Click **Home > Get started > Start guided setup** to select a face and microphone.
 4. Follow the [OBS setup guide](docs/QUICK-START.md) and make a short test recording.
 
-This is an unsigned Windows build. Download only from a trusted source. Real Windows microphone and OBS capture testing must be completed before public distribution.
+This is an unsigned Windows build. Download only from a trusted source. The owner reports testing the Windows build and OBS integration successfully. Wider hardware compatibility has not yet been independently verified.
 
 ## Support and development
 

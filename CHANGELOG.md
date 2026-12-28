@@ -9,4 +9,4 @@
 - Compatible settings migration from earlier builds.
 - Premium purchases disabled.
 
-Automated checks passed in a Linux Godot environment. Physical Windows microphone input, OBS capture and signing remain unverified. Publication pending rights review.
+Automated checks passed in a Linux Godot environment. The owner reports successfully testing the Windows build and OBS integration on December 28, 2026. Independent Windows testing, additional hardware coverage and signing remain unverified. Publication pending rights review.
