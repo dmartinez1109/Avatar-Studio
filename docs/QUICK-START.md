@@ -15,7 +15,7 @@ Compare all 64 characters with [SHA256SUMS.txt](SHA256SUMS.txt), ignoring capita
 1. Back up any existing settings and close earlier copies. Extract the ZIP into a new folder using **Extract All**.
 2. Start `AvatarStudio-FREE.exe`. Keep the dashboard and avatar windows open. Reopen the setup wizard from **Preferences → Setup guide**.
 3. In **Avatars → All avatars**, choose a live avatar. In **Microphone**, choose your input and run **Automatic setup**. Stay quiet for four seconds and speak normally for six.
-4. Use **Test mic**. Check that the mouth moves with speech and closes during pauses. In **Camera**, choose **Fit** to reset the framing.
+4. Use **Test mic**. Check that the mouth moves with speech and closes during pauses. In **Camera**, turn off **Lock position** if enabled, then choose **Fit** to reset the framing.
 
 ## Capture the avatar in OBS
 
