@@ -1,4 +1,4 @@
-# Avatar Studio • Choco Edition
+# Avatar Studio • 
 
 ![Avatar Studio. One mic. 136 avatars.](images/avatar-studio.jpg)
 
