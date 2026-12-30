@@ -21,7 +21,7 @@
 
 ## Download and setup
 
-**[Check the ZIP and EXE scan reports, file hashes and privacy notes](docs/DOWNLOAD-TRUST.md)** before opening the app. Wait to run the EXE while its scan warnings are unresolved.
+**Download check · December 30, 2026** — Microsoft Defender found no threats in the ZIP or extracted EXE. On VirusTotal, 0 of 60 vendors flagged the ZIP and 2 of 69 flagged the EXE. We’ve requested a review of both detections. **Wait to run the app until they’re resolved.** [View scan reports, file hashes and privacy notes](docs/DOWNLOAD-TRUST.md).
 
 [Download AvatarStudio-LipSync-Update-Windows.zip for 64-bit Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco) under **Assets**. The Windows executable is unsigned. If you’re upgrading, close Avatar Studio and back up `%APPDATA%\AvatarStudioFreePublic` first.
 
