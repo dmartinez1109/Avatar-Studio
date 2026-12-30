@@ -1,32 +1,39 @@
-# Avatar Studio 1.0 Free
+# Avatar Studio • Choco Edition
 
-Use your microphone to animate an avatar in OBS on 64-bit Windows. No sign-in, subscription or payment is required.
+![Avatar Studio. One mic. 136 avatars.](images/avatar-studio.jpg)
 
-**[Check Windows downloads](https://github.com/dmartinez1109/Avatar-Studio/releases)** · [Windows and OBS setup](docs/QUICK-START.md) · [Join Discord](https://discord.gg/bkSNvPzRhR)
+**Stream in OBS without a webcam.** Pick one of 136 free avatars and talk into your microphone. Your avatar follows your voice in a separate window. No account or subscription required.
 
-Look for **v1.0** and the exact Originals ZIP below. If only v1.0.1 or v1.0.0 is listed, the Originals download is still pending.
+**[Download for Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco)** · **[Watch the YouTube trailer](https://youtu.be/Q9catMypVjo)** · **[Browse 58 screenshots across all 11 tabs](docs/GALLERY.md)**
+
+## Inside Avatar Studio
+
+| [Choose an avatar](images/screens/avatars.png) | [Run your stream](images/screens/dashboard.png) |
+| :--- | :--- |
+| [![The light theme with the newest avatars at the top](images/screens/avatars.png)](images/screens/avatars.png) | [![The dashboard in dark mode](images/screens/dashboard.png)](images/screens/dashboard.png) |
+
+- **Find a character fast.** The 20 newest free portraits appear first. New profiles start in light mode. Use the upper-right button to switch themes.
+- **Tune movement.** For the 36 free Choco portraits, open **Movement → Physics** and use **Test bounce** while adjusting the 12 sliders.
+- **Try changes privately.** Both **Try body & face** and **Try wardrobe** start with your selected avatar. Choco clothing is fixed. The wardrobe preview adjusts brightness and saturation across the portrait.
+- **React while you play.** Set shortcuts for expressions and actions, or use Compact mode to keep favorite controls in reach.
+
+**[Explore every tab in the screenshot gallery →](docs/GALLERY.md)**
+
+## Download and setup
+
+[Download AvatarStudio-LipSync-Update-Windows.zip for 64-bit Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco) under **Assets**. The Windows executable is unsigned. If you’re upgrading, close Avatar Studio and back up `%APPDATA%\AvatarStudioFreePublic` first.
 
 ## Your first stream
 
-1. Under **Assets**, download `AvatarStudio-1.0-FREE-Originals-Windows.zip`. The GitHub source archives contain documentation only.
-2. Right-click the ZIP, choose **Extract All**, then run `AvatarStudio-FREE.exe`. This build is unsigned. You can [verify the ZIP](docs/QUICK-START.md#verify-the-download) before opening it.
-3. Choose **Avatars → All avatars**. In **Microphone**, run **Automatic setup**.
-4. In OBS, capture the separate **Avatar Studio – Avatar** window. Add microphone audio separately.
+1. **Start Avatar Studio.** Right-click the ZIP, choose **Extract All** and run `AvatarStudio-FREE.exe`. Pick a character in **Avatars**.
+2. **Connect your mic.** Open **Microphone**, choose your input and run **Automatic setup**. Enable **Lip sync** and set **Mouth movement** above zero. Use **Test mic** to check that the mouth opens when you speak and closes when you pause.
+3. **Add the avatar to OBS.** Under **Sources**, click **+ → Game Capture → Capture specific window**. Choose `[AvatarStudio-Avatar.exe] Avatar Studio – Avatar`. Turn **Allow Transparency** on and **Capture Cursor** off.
+4. **Check your recording.** Keep the avatar window open. Confirm your mic appears once in the OBS mixer and record a short clip. You should see only your avatar over the game and hear your voice.
 
-## What you can use
+[Full Windows and OBS instructions](docs/CHOCO-SETUP.md) · [Troubleshooting](docs/CHOCO-SETUP.md#quick-fixes)
 
-- **Free** includes 106 built-in live avatars, microphone-driven mouth movement, reactions, camera framing and local profiles.
-- **Premium preview** includes 50 of the built-in avatars. Try them as often as you like. Previews are watermarked and cannot be saved, exported or sent to the live avatar through the app. Premium sales are closed.
-- **Privacy** depends on your OBS source. Display Capture can show controls and previews. Capture only the avatar window.
+## Help and updates
 
-[User guide](docs/USER-GUIDE.txt) · [Release notes](docs/RELEASE-NOTES-1.0.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md) · [Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
+[Report a bug](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=feature_request.yml) · [Join Discord](https://discord.gg/bkSNvPzRhR)
 
-## Avatar gallery
-
-A sample of 100 of the 106 included avatars.
-
-![A grid of animated avatar designs including animals, objects and food](images/originals-1.0.jpg)
-
-## Help
-
-[Report a bug](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=bug_report.yml) or [suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=feature_request.yml). GitHub requires an account to post. Leave out personal photos, private recordings, credentials and backups.
+[Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
