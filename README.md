@@ -4,7 +4,7 @@
 
 **Stream in OBS without a webcam.** Pick one of 136 free avatars and talk into your microphone. Your avatar follows your voice in a separate window. No account or subscription required.
 
-**[Download for Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco)** · **[Watch the YouTube trailer](https://youtu.be/Q9catMypVjo)** · **[Browse 58 screenshots across all 11 tabs](docs/GALLERY.md)**
+**[Download for Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-)** · **[Watch the YouTube trailer](https://youtu.be/Q9catMypVjo)** · **[Browse 58 screenshots across all 11 tabs](docs/GALLERY.md)**
 
 ## Inside Avatar Studio
 
@@ -13,8 +13,8 @@
 | [![The light theme with the newest avatars at the top](images/screens/avatars.png)](images/screens/avatars.png) | [![The dashboard in dark mode](images/screens/dashboard.png)](images/screens/dashboard.png) |
 
 - **Find a character fast.** The 20 newest free portraits appear first. New profiles start in light mode. Use the upper-right button to switch themes.
-- **Tune movement.** For the 36 free Choco portraits, open **Movement → Physics** and use **Test bounce** while adjusting the 12 sliders.
-- **Try changes privately.** Both **Try body & face** and **Try wardrobe** start with your selected avatar. Choco clothing is fixed. The wardrobe preview adjusts brightness and saturation across the portrait.
+- **Tune movement.** For the 36 free portraits, open **Movement → Physics** and use **Test bounce** while adjusting the 12 sliders.
+- **Try changes privately.** Both **Try body & face** and **Try wardrobe** start with your selected avatar. . The wardrobe preview adjusts brightness and saturation across the portrait.
 - **React while you play.** Set shortcuts for expressions and actions, or use Compact mode to keep favorite controls in reach.
 
 **[Explore every tab in the screenshot gallery →](docs/GALLERY.md)**
