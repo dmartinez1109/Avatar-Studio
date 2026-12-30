@@ -21,6 +21,8 @@
 
 ## Download and setup
 
+**[Check the ZIP and EXE scan reports, file hashes and privacy notes](docs/DOWNLOAD-TRUST.md)** before opening the app. Wait to run the EXE while its scan warnings are unresolved.
+
 [Download AvatarStudio-LipSync-Update-Windows.zip for 64-bit Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco) under **Assets**. The Windows executable is unsigned. If you’re upgrading, close Avatar Studio and back up `%APPDATA%\AvatarStudioFreePublic` first.
 
 ## Your first stream
