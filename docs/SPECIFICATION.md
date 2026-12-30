@@ -1,31 +1,13 @@
-# Avatar Studio — Product specification
+# Avatar Studio 1.0 Free
 
-## Goal
-Let streamers present an animated face driven by their microphone through a dedicated avatar window compatible with OBS on Windows 64-bit.
+## Live use
 
-## Free edition — acceptance criteria
+On 64-bit Windows, users can select from 106 built-in avatars, import their own artwork, choose microphone input, control lip sync and frame a separate transparent avatar window. Accounts and payment are not required.
 
-- A fresh launch requires no account or subscription. Microphone starts off.
-- The user can choose from 159 free avatars, search, favorite, upload a permitted local image, or restore a hidden face.
-- With voice input selected, speech drives the mouth. Pauses close the mouth. Blinking and reactions remain available. After a device reconnect the user can recover microphone input.
-- Eight core live reactions are available. The app offers simple and advanced controls and a compact dashboard.
-- The separate avatar window supports transparent OBS capture. Changes committed via Go live affect it, while private previews leave it unchanged.
-- The 14 premium character demos and additional paid actions are clearly labeled and remain in the control window. No checkout or paid live entitlement is available.
-- Existing compatible local settings migrate safely and backups are available. A user can test the mic and avatar before streaming.
+## Premium preview
 
-## Owner edition
+Try Premium opens a watermarked preview with 50 choices drawn from the built-in collection. Actions and temporary edits are isolated from the live window. The demo blocks in-app save, export and live output. Closing the preview discards temporary edits. External screen capture is possible.
 
-Keep the Owner package and application source in a separate private development location. Do not attach them to the public download repository. The current offline edition split is a preview restriction, not robust copy protection.
+## Release checks
 
-## Validation and release
-
-- Run automated regression checks for layout, avatar selection, microphone signal response, premium restrictions, and version handling.
-- Test a clean installation and an upgrade on Windows 64-bit. Capture the separate avatar window with OBS while recording actual speech and gameplay.
-- Verify transparent capture and audio sync, microphone reconnect, application restart, and privacy of previews.
-- Review rights for media and branding before distributing the app. Confirm package checksums and note signing status.
-- Use semantic versions: 1.0.1 for fixes, 1.1.0 for new compatible features, and 2.0.0 for breaking changes.
-- Keep changes, known issues, and validation results in the release notes.
-
-## Feedback
-
-GitHub Issues will collect bug reports and feature ideas. Avoid posting personal photos, private recordings or backups in issue attachments. In 1.0.1, Home and Settings > Help provide three discoverable buttons that open the official report, suggestion and issue-list pages. The app must not submit diagnostic data or private information automatically. Posting requires signing in to GitHub in the browser. A prominent Join Discord button on Home and shortcuts in the sidebar and Help open the official community invite without transmitting app data.
+Check the archive contents, version and hash. Verify selection, imported images, motion, avatar framing, preview restrictions and live isolation. Record automated and hardware testing separately. Keep private packages and development files out of public downloads.

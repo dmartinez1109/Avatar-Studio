@@ -1,39 +1,24 @@
-# Avatar Studio 1.0.1
+# Avatar Studio 1.0 Free
 
-**One Mic. Hundreds of Faces.**
+Use your microphone to animate an avatar in OBS on 64-bit Windows. No sign-in, subscription or payment is required.
 
-Avatar Studio is a Windows desktop app for streamers and content creators who want to appear on stream as an animated avatar. Choose a face, connect your microphone and add the separate avatar window to your OBS scene.
+**[Download the latest Windows release](https://github.com/dmartinez1109/Avatar-Studio/releases/latest)** · [Windows and OBS setup](docs/QUICK-START.md) · [Join Discord](https://discord.gg/bkSNvPzRhR)
 
-> **Release status:** Version 1.0.1 is available as a free Windows download. The owner reports successful Windows and OBS integration testing.
+## Your first stream
 
-## [Join Discord — Click here to join](https://discord.gg/bkSNvPzRhR)
+1. Under **Assets**, download `AvatarStudio-1.0-FREE-Originals-Windows.zip`. The GitHub source archives contain documentation only.
+2. Right-click the ZIP, choose **Extract All**, then run `AvatarStudio-FREE.exe`. This build is unsigned. You can [verify the ZIP](docs/QUICK-START.md#verify-the-download) before opening it.
+3. Choose **Avatars → All avatars**. In **Microphone**, run **Automatic setup**.
+4. In OBS, capture the separate **Avatar Studio – Avatar** window. Add microphone audio separately.
 
-Join the Avatar Studio community to ask questions, share feedback and discuss future updates.
+## What you can use
 
-[Download the latest release](https://github.com/dmartinez1109/Avatar-Studio/releases/latest) · [Installation and OBS guide](docs/QUICK-START.md) · [Report a bug or suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new/choose)
+- **Free** includes 106 built-in live avatars, microphone-driven mouth movement, reactions, camera framing and local profiles.
+- **Premium preview** includes 50 of the built-in avatars. Try them as often as you like. Previews are watermarked and cannot be saved, exported or sent to the live avatar through the app. Premium sales are closed.
+- **Privacy** depends on your OBS source. Display Capture can show controls and previews. Capture only the avatar window.
 
-![Avatar Studio 1.0.1 dashboard with Join Discord and feedback buttons](images/home-1.0.1.jpg)
+[User guide](docs/USER-GUIDE.txt) · [Release notes](docs/RELEASE-NOTES-1.0.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md) · [Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
 
-## Features
+## Help
 
-- 159 free avatars, with custom image uploads and favorites.
-- Microphone-driven speech animation, eye blinks, winks and mouth movement.
-- Eight live reactions, customizable looks and a compact dashboard.
-- Separate OBS avatar window with transparency support.
-- Premium feature and character previews for trying features privately. Purchasing is currently unavailable.
-- Local microphone processing and settings; no account or subscription required.
-
-## Getting started
-
-1. Download the Free Windows 64-bit ZIP from Releases.
-2. Extract the ZIP and start `AvatarStudio-FREE.exe`.
-3. Click **Home > Get started > Start guided setup** to select a face and microphone.
-4. Follow the [OBS setup guide](docs/QUICK-START.md) and make a short test recording.
-
-This is an unsigned Windows build. Download only from a trusted source. The owner reports testing the Windows build and OBS integration successfully. Wider hardware compatibility has not yet been independently verified.
-
-## Support and development
-
-[Report a bug](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=bug_report.yml) or [suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=feature_request.yml) using the issue forms. See [open issues](https://github.com/dmartinez1109/Avatar-Studio/issues) for existing reports. A free GitHub account is required to submit feedback. See the [changelog](CHANGELOG.md) for version history, the [roadmap](docs/ROADMAP.md) for planned work, and the [product specification](docs/SPECIFICATION.md) for expected behavior. Please do not attach private photos, backups, credentials or recordings of others without permission.
-
-This repository provides release documentation and Free downloads. Application source and Owner Edition are maintained separately. Third-party acknowledgments are included in [THIRD-PARTY-NOTICES.txt](docs/THIRD-PARTY-NOTICES.txt).
+[Report a bug](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=bug_report.yml) or [suggest a feature](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=feature_request.yml). GitHub requires an account to post. Leave out personal photos, private recordings, credentials and backups.

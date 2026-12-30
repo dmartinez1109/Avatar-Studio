@@ -1,29 +1,33 @@
-# Quick start
+# Windows and OBS setup
 
-## Windows
+## Verify the download
 
-1. Extract the downloaded ZIP to a new folder.
-2. Start AvatarStudio-FREE.exe and keep the control and avatar windows open.
-3. Choose **Home > Get started > Start guided setup**.
-4. Select a face and run microphone setup. Stay quiet for four seconds, then speak for six seconds.
-5. Keep Demo mode off when using your own microphone.
+Download `AvatarStudio-1.0-FREE-Originals-Windows.zip` from [Releases](https://github.com/dmartinez1109/Avatar-Studio/releases). In the folder containing the ZIP, open PowerShell and run
 
-## OBS
+```powershell
+Get-FileHash -Algorithm SHA256 ".\AvatarStudio-1.0-FREE-Originals-Windows.zip" | Select-Object -ExpandProperty Hash
+```
 
-1. In Sources, add Game Capture.
-2. Select Capture specific window.
-3. Choose `[AvatarStudio-Avatar.exe] Avatar Studio – Avatar`.
-4. Enable Allow Transparency, disable Capture Cursor and place the source above the game.
-5. Add your microphone separately as an audio source in OBS.
-6. Record a test and verify motion, transparency and audio sync before going live.
+Compare all 64 characters with [SHA256SUMS.txt](SHA256SUMS.txt), ignoring capitalization. If they differ, stop and download a fresh copy. A matching hash confirms the file matches this release. The Windows executable is unsigned.
 
-To test paid previews privately, capture only the separate avatar window. Display Capture may show your controls. Premium previews are limited to the control window.
+## Start Avatar Studio
+
+1. Back up any existing settings and close earlier copies. Extract the ZIP into a new folder using **Extract All**.
+2. Start `AvatarStudio-FREE.exe`. Keep the dashboard and avatar windows open. Reopen the setup wizard from **Preferences → Setup guide**.
+3. In **Avatars → All avatars**, choose a live avatar. In **Microphone**, choose your input and run **Automatic setup**. Stay quiet for four seconds and speak normally for six.
+4. Use **Test mic**. Check that the mouth moves with speech and closes during pauses. In **Camera**, choose **Fit** to reset the framing.
+
+## Capture the avatar in OBS
+
+1. Under **Sources**, add **Game Capture** and choose **Capture specific window**.
+2. Select `[AvatarStudio-Avatar.exe] Avatar Studio – Avatar`. The app opens this window for you. Only the Free launcher is in the ZIP.
+3. Enable **Allow Transparency**, disable **Capture Cursor** and position the source above the game.
+4. Make sure your microphone is in the OBS mixer once. Avatar animation does not add an audio track.
+5. Record a short test. Speak, pause, then open **Try Premium**. Confirm that the recording shows only your Free avatar and that audio is in sync.
 
 ## Troubleshooting
 
-- No avatar? Open Settings > OBS > Reopen avatar, then reselect the window in OBS.
-- Mouth not moving? Check the microphone meter, turn Demo off and rerun mic setup.
-- Performance problems? Select Light in Settings > Speed.
-- Upgrading? Back up settings first and close the earlier version.
-
-Consult the [complete user guide](USER-GUIDE.txt) for further details.
+- **Missing window** — Choose **Dashboard → Open window**, then select the target again in OBS.
+- **Mouth stays still** — Check the input meter, microphone selection and **Lip sync**. Repeat **Automatic setup**.
+- **Controls visible on stream** — Check for active Display Capture sources and select only the avatar window.
+- **Need more help?** See the [user guide](USER-GUIDE.txt) or [report an issue](https://github.com/dmartinez1109/Avatar-Studio/issues/new?template=bug_report.yml).

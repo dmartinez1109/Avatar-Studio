@@ -1,221 +1,43 @@
-AVATAR STUDIO   /   FREE 1.0   /   WINDOWS 64-BIT
-One Mic. Hundreds of Faces.
+AVATAR STUDIO 1.0 FREE  |  WINDOWS 64-BIT
 
-FIRST STEPS
-1. Close any earlier copy. Back up your settings if you used the app before.
-2. Right-click the ZIP, pick Extract All and open the new folder.
-3. Double-click AvatarStudio-FREE.exe. Keep both windows open.
-4. Click Home > Get started > Start guided setup. If the window is narrow,
-   choose Home from the page list at the top.
+FIRST RUN
+Extract the entire ZIP, open AvatarStudio-FREE.exe and follow the guide.
+You can return to it from Preferences > Setup guide.
+If you used an earlier version, back up your settings before switching.
 
-OBS CAPTURE
-In Game Capture, select Capture specific window and choose
-[AvatarStudio-Avatar.exe] Avatar Studio – Avatar. Enable Allow Transparency.
-Capture the avatar window only. The controls contain private previews.
-If upgrading from VTube Live or MultiFace, reselect this source. On the
-first launch, Avatar Studio copies compatible local settings and uploads
-into its own folder. The original files stay in place.
+CHOOSE AN AVATAR
+Open Avatars and search by name. The Originals filter shows the built-in
+collection. Select Favorite to find a look quickly next time.
+Use Import for a local image you have permission to use. Keep the original
+file backed up. Check alignment by speaking and blinking.
 
-PICK A FACE
-1. Open Faces. Click any of the 159 free avatars to use it.
-   All faces mixes the characters in a fixed order, including uploads.
-   Use Favorites to get to your saved faces quickly.
-   Earlier copies of the four bonus characters now share one tile each.
-   Your original files stay on this PC.
-2. Search by name or open All faces to see Favorites, Recent or My uploads.
-3. Add favorite saves the face you are using. Shuffle picks a different
-   face from the list on screen. Free avatars clears your search.
-4. Upload a new face opens a file on this PC. Pick a PNG, JPG or WebP.
-   Check the eye and mouth dots, then click Use this face. Your picture
-   stays on this PC. You can also open a shared .cmf look.
-5. More lets you go back or forward, share a look or hide a face.
-   To bring one back, choose More > Hidden faces and click its picture.
-6. Open Premium (14) from Home or Faces. Each demo has a PREVIEW
-   mark on the face and says COMING IN THE PAID VERSION. Try Blink,
-   Wink or Talk. Talk simulates speech without playing any sound.
-   Turn on your mic to drive the mouth with your voice. You can also
-   try actions, mixes, sequences and local shortcut demos here.
-   Use Prev and Next to compare faces during a demo. The left and
-   right arrow keys work outside text fields and Custom hotkeys.
-   Press Esc or click Close to return to the Premium character list.
-   Live use requires the paid version. Sales have not opened yet.
-   Your free avatar stays in the separate OBS window. The app does
-   not let you send a paid preview live, save it or export its face.
-   Use Game Capture for AvatarStudio-Avatar.exe to avoid sharing your controls.
-   There is no checkout in this release.
+TUNE YOUR MICROPHONE
+In Microphone, select the input you speak into and choose Automatic setup.
+Stay quiet for four seconds and speak normally for six seconds. Try Test mic.
+If the mouth moves during pauses, repeat setup in your streaming environment.
+Check Lip sync if the input meter moves while the mouth stays closed.
 
-TALKING
-The teeth and tongue match the face automatically. The illustrated
-versions keep their cartoon mouths. Leave Mouth style on its default
-for the natural look. Click Test mouth to try it without a microphone.
+FRAME YOUR AVATAR
+Use Camera to zoom and position the avatar. Fit restores the default view.
+The Dashboard opens the separate avatar window with Open window.
 
-QUICK TOUR
-* Stop holds the face still and clears props. Resume starts it again.
-  This does not mute OBS. Press F2 in the app to clear actions.
-* Drag the handle on the left edge of the preview to make it wider.
-  Use + or - to zoom. Double-click the picture outside Customize for
-  full screen. Press Esc to return. If your window is narrow, make it
-  wider to show all preview buttons.
-* In Microphone, Auto level gently adjusts mouth response during speech.
-  It leaves your actual mic volume alone. Turn it off for manual tuning.
-* Click a slider number, type a value and press Enter. Esc cancels.
-  Click the star next to it. Go to Home > My dashboard > Pinned settings.
-* Click Mini for a small dashboard. Pick Favorites to see your quick list.
-  Click Return to app to return to the main window.
-* Under Settings > Help > Appearance, choose an accent or preview color.
-  You can turn animation in menus off. OBS still gets its usual picture.
-* Under Settings > Speed, enable live PC stats for this session. Allow
-  time for Windows to report numbers. The stats stay off your stream.
-  This optional feature uses local PowerShell performance counters.
+TRY PREMIUM
+Choose Try Premium. Select from 50 of the built-in avatars. Try Activities,
+Reactions, Body & face or Wardrobe. Select an outfit before changing its
+width. Stream-safe mode hides smoking and alcohol in the preview.
+The watermark identifies a temporary demo. Your Free avatar remains live.
+Exit preview or press Escape to return. Demo changes cannot be saved,
+exported or applied to the live window. Premium sales are closed.
 
-MORE HELP
-This release follows 0.12.8. Your old ZIP still works as a backup.
+CAPTURE IN OBS
+Add Game Capture > Capture specific window and select
+[AvatarStudio-Avatar.exe] Avatar Studio – Avatar.
+Enable Allow Transparency and turn off Capture Cursor. Put the source
+above your game. Check your microphone separately in the OBS mixer.
+Make a short test recording before streaming. Display Capture can reveal
+private previews or other applications.
 
-1. Home > My dashboard. Click a button to use it. Drag it onto another
-   button to swap them. In Edit buttons, pick a button, then a reaction,
-   face or control. Click Set button. Clear empties the selected button.
-   A mic button changes the avatar input. It cannot mute OBS or Discord.
-2. Home > Get started > Practice off stream. Try Talk, Blink and Laugh.
-   These three examples only play in the controls.
-3. Faces > More > Hide this face removes a face from the list.
-   More > Hidden faces lets you restore it.
-4. Customize > Tune this face. Test talking and adjust the slider.
-   100% is the usual amount. The mic still controls speech.
-   In Saved looks, name a look and click Save. Wear brings it back.
-   Replace and Delete change stored looks straight away.
-5. Microphone. The app retries a stalled mic. Use Refresh to retry now.
-   With fallback off, a missing mic stays silent until it comes back.
-6. Settings > Speed > 30-second stream test. Try it while recording
-   a game. Check the recording for smooth movement and matching sound.
-7. Settings > Help > Language and colors. Switch the main controls to
-   Spanish or Brazilian Portuguese. Some text stays in English.
-8. Settings > Files > Automatic backup shows a local copy of earlier
-   settings and photos from the first launch of this version. To move
-   your setup to another PC, use Full backup. It includes the dashboard,
-   face adjustments and looks. Keep these files private.
-9. Settings > Help > Updates. Leave this blank for now. No public feed
-   is live. If you set one, the app contacts that address when you check
-   or at launch if enabled. It never installs anything for you.
-
-DISPLAY
-The app fits the available screen when you open it. A+ and A- adjust text.
-Auto fits the window and resets text size on your current screen.
-To move the controls, drag the title bar to another monitor, release it
-and wait a moment. You can also use Settings > Speed > Next screen when
-more than one screen is available. If the display arrangement changes,
-the app may use your main monitor again.
-Your OBS picture quality is separate. Choose Settings > Speed to adjust it.
-
-BEFORE STREAMING
-Click Home > Get started > Check before streaming. Speak and pause. Check for Demo mode,
-a missing microphone or a hidden avatar. Record a few seconds in OBS to
-confirm the picture and sound. The app cannot see your OBS scene.
-The app is unsigned. Only use a download you trust.
-
-GUIDED SETUP
-1. Choose a face. Click Next.
-2. Choose your mic. Click Set up my mic. Follow the timer.
-3. Try a reaction. Hover to preview it. Click to play it.
-4. Follow the OBS steps and click Finish. You start the stream in OBS.
-
-USEFUL BUTTONS
-Choose Simple for the basics. Click Advanced for extra controls.
-Click Find a setting to search. Open Settings for OBS, speed and files.
-In Customize, click the eyes or mouth on the avatar, or use the list.
-Test talking previews a mouth movement on the controls only.
-Use Private preview to change a look off stream. Click Go live to keep it
-or Discard to go back. Go live applies the look to the avatar in OBS.
-
-MAKE IT TALK
-
-Click Faces > Free avatars and pick any of the 159 live characters.
-Click Microphone and choose your microphone. Click Set up my mic.
-Stay quiet for 4 seconds. Talk for 6 seconds.
-No mic handy? Click Home > Try without a mic.
-Switch off Demo in Microphone when you want to use your own voice.
-
-SHOW THE FACE IN OBS
-
-In OBS, under Sources, click + and choose Game Capture.
-Choose Capture specific window.
-Pick [AvatarStudio-Avatar.exe] Avatar Studio – Avatar.
-Turn on Allow Transparency and turn off Capture Cursor.
-Click OK. Drag the face above the game in your Sources list.
-Drag a corner to resize it. Record a short test before going live.
-
-Capture the avatar window only. Your controls can stay minimized.
-OBS still needs your microphone as an audio source.
-
-TRY PAID FEATURES FOR FREE
-
-1. Open Faces and pick a character.
-2. Click Actions, then Preview paid actions. Pick a name to play it.
-   Search or use All paid actions to find Eat, Drink, Smoke, Gaming,
-   Reactions, Movement, Props & signs or Stream effects.
-3. Try Cheers and change the drink. Click Replay to watch again.
-4. Build a sequence lets you play actions one after another.
-   Try the example, then add steps. The time is the wait before
-   the next step. Use the arrow to move a step up or X to remove it.
-5. Mix two actions lets you play a reaction and a prop together.
-6. In Custom hotkeys, pick an action and click Add key. Hold Ctrl and
-   Shift and press 7. Press that combination again to play the action.
-   Add more keys or click Remove. Test keys work in this tab only.
-7. Press Esc or click Close to return. In a small window, use the top
-   menu to switch tabs. Closing clears your trial keys and steps.
-
-The large PREVIEW label is only on the demo. You can replay as often
-as you like. Your OBS avatar stays live with the free controls.
-Capture AvatarStudio-Avatar.exe in OBS. Display Capture can show the preview.
-You cannot save or send paid actions to OBS in Free. Sales are off.
-
-TRY A REACTION
-
-The eight reactions below are free. All new actions, Build a sequence,
-Mix two actions, smoke, food, drinks, stream effects and custom hotkeys
-belong to the paid edition. Purchases are off in this release.
-
-Click Actions. Hover to preview, then click to play.
-Laugh, Angry, Surprised, Dude are you kidding me, Eye roll,
-Confused, Happy and Wink are included. Press F2 to stop.
-Open Quick buttons to choose favorites for one-click access.
-Use Quick or Mini to play your favorites. Custom reaction hotkeys
-are paid features. You can still use F2 to stop actions in this app.
-
-Upgrading from Free 0.9.8? Your old reaction keys will no longer fire.
-If you added a Free hotkeys script, remove it in OBS > Tools > Scripts.
-Game Capture works without it.
-
-MAKE IT YOURS
-
-Customize changes the eyes, mouth, hair, glasses and more.
-Faces > Upload a new face imports a picture. Start with closed lips and clear eyes.
-Use images you have permission to share. A shared custom look includes
-your picture. Keep full backups private.
-Press F12 for favorites. F3 and F4 change faces.
-Private preview lets you try changes off stream. Go live applies them
-to the avatar. It does not start a stream.
-
-NEED HELP?
-
-No face? Go to Settings > OBS. Click Reopen avatar. Wait 15 seconds, then select the new
-AvatarStudio-Avatar.exe window in OBS. See Settings > Help for more checks.
-Mouth stays still? Turn Demo off, check the Mic meter and try setup again.
-Quiet words missed? Raise sensitivity. Mouth barely opens? Raise Mouth opening.
-Jumpy lips? Raise smoothing a little. Too much can delay the mouth.
-Game slowing down? Choose Light under Settings > Speed.
-
-ABOUT THIS DOWNLOAD
-
-No account or subscription needed. No watermark on the live free avatar.
-Eight reactions are ready to use live. Try the other 160 actions and
-four effects in the preview. Try the 14 paid characters under Faces.
-
-This unsigned release creates AvatarStudio-Avatar.exe for the separate OBS window.
-Allow around 350 MB of disk space, plus room for photos and backups.
-Mic analysis runs on this computer. Your mic starts off on a fresh setup.
-On upgrade, check your mic and settings before streaming. Run one version
-at a time. Back up old setups first. Free uses separate preferences and
-copies earlier Free or Public settings on first run. Custom photos are shared on this PC.
-
-This independent app is not affiliated with OBS Studio.
-Godot Engine and other software credits are in THIRD-PARTY-NOTICES.txt.
+HELP
+https://github.com/dmartinez1109/Avatar-Studio/issues
+Include your Windows and OBS versions and the steps to reproduce an issue.
+Keep private recordings, photos and backups out of public reports.

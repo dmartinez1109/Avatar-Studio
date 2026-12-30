@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Avatar Studio version
-      placeholder: 1.0.0
+      placeholder: "1.0 Free – Originals"
     validations:
       required: true
   - type: input

@@ -1,6 +1,19 @@
 # Changelog
 
-## 1.0.1 — Community Update
+## 1.0 Free — Originals edition
+
+- Restart public version numbering at `v1.0`. Earlier builds used `v1.0.0` and `v1.0.1`.
+- Include 106 built-in avatars and local image imports.
+- Offer temporary, watermarked Premium previews on 50 built-in avatars, separate from live output.
+- Update the Windows and OBS instructions for the new dashboard.
+
+[Release notes](docs/RELEASE-NOTES-1.0.md)
+
+## Earlier builds
+
+
+
+### 1.0.1 — Community Update
 
 - Add a large Join Discord button at the top of Home, plus sidebar and Help shortcuts.
 - Add Report a bug, Suggest a feature and View all reports to Home and Settings > Help.
@@ -11,7 +24,7 @@
 
 Automated checks passed, including Discord and feedback destinations, layout and premium-preview restrictions. Windows browser launch and live OBS checks for this update remain to be confirmed. The Free ZIP is available in [release v1.0.1](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0.1).
 
-## 1.0.0 — first release
+### 1.0.0 — first release
 
 - Avatar Studio branding, version display and Windows executable metadata.
 - Free edition with 159 avatars and 14 premium character previews.
