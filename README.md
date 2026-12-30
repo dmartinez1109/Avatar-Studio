@@ -4,7 +4,7 @@
 
 **Stream in OBS without a webcam.** Pick one of 136 free avatars and talk into your microphone. Your avatar follows your voice in a separate window. No account or subscription required.
 
-**[Download for Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-)** · **[Watch the YouTube trailer](https://youtu.be/Q9catMypVjo)** · **[Browse 58 screenshots across all 11 tabs](docs/GALLERY.md)**
+**[Download for Windows](https://github.com/dmartinez1109/Avatar-Studio/releases/tag/v1.0-choco)** · **[Watch the YouTube trailer](https://youtu.be/Q9catMypVjo)** · **[Browse 58 screenshots across all 11 tabs](docs/GALLERY.md)**
 
 ## Inside Avatar Studio
 
