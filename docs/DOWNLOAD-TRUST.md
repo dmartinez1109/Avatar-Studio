@@ -17,18 +17,7 @@ Compare all 64 characters with the ZIP value below. Capitalization doesn't matte
 | [ZIP scan report](https://www.virustotal.com/gui/file/b5597fb3911826694528e82cd15b6418c45fde0aa22ec9f57a5bc8ea94d59c4c) | `B5597FB3911826694528E82CD15B6418C45FDE0AA22EC9F57A5BC8EA94D59C4C` |
 | [AvatarStudio-FREE.exe scan report](https://www.virustotal.com/gui/file/cf8679d2f3dc41f3aad6da53d23f4f3ba336341bbe7b27c285677b8c9bb6c1b9) | `CF8679D2F3DC41F3AAD6DA53D23F4F3BA336341BBE7B27C285677B8C9BB6C1B9` |
 
-## Scan results on December 30, 2026
-
-**Wait to run the app while the two EXE detections remain unresolved.** We asked both vendors to review their findings.
-
-| File | Local Microsoft Defender scan | VirusTotal |
-| --- | --- | --- |
-| Windows ZIP | No threats found | 0 of 60 vendors flagged it |
-| Extracted AvatarStudio-FREE.exe | No threats found | 2 of 69 vendors flagged it |
-
-Gridinsoft (no cloud) reported `Trojan.Heur!.0225202F`. Trapmine reported `Malicious.high.ml.score`. We haven’t confirmed whether these are false positives. The ZIP and the extracted EXE have separate reports. The ZIP result does not clear the EXE.
-
-A matching hash confirms that your file matches the published copy. It cannot establish that the app is safe. Keep Windows security protections enabled.
+**Review the EXE report before running the app.** The archive scan does not cover the executable inside this multi-file ZIP. The separate EXE report includes vendor warnings. Leave the app closed while the warnings are unresolved. Results can change. A matching hash confirms file integrity. Neither a hash nor a scan guarantees safety or verifies the publisher. Keep Windows security protections enabled. If you see a warning you don't understand, stop before running the app.
 
 ## Microphone, photos and settings
 
