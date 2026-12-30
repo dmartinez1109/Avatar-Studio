@@ -2,7 +2,9 @@
 
 Use your microphone to animate an avatar in OBS on 64-bit Windows. No sign-in, subscription or payment is required.
 
-**[Download the latest Windows release](https://github.com/dmartinez1109/Avatar-Studio/releases/latest)** · [Windows and OBS setup](docs/QUICK-START.md) · [Join Discord](https://discord.gg/bkSNvPzRhR)
+**[Check Windows downloads](https://github.com/dmartinez1109/Avatar-Studio/releases)** · [Windows and OBS setup](docs/QUICK-START.md) · [Join Discord](https://discord.gg/bkSNvPzRhR)
+
+Look for **v1.0** and the exact Originals ZIP below. If only v1.0.1 or v1.0.0 is listed, the Originals download is still pending.
 
 ## Your first stream
 
@@ -18,6 +20,12 @@ Use your microphone to animate an avatar in OBS on 64-bit Windows. No sign-in, s
 - **Privacy** depends on your OBS source. Display Capture can show controls and previews. Capture only the avatar window.
 
 [User guide](docs/USER-GUIDE.txt) · [Release notes](docs/RELEASE-NOTES-1.0.md) · [Changelog](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md) · [Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
+
+## Avatar gallery
+
+A sample of 100 of the 106 included avatars.
+
+![A grid of animated avatar designs including animals, objects and food](images/originals-1.0.jpg)
 
 ## Help
 
